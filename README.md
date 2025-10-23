@@ -339,4 +339,5 @@ For support, email support@ecommerce.com or create an issue in the repository.
 - [ ] Social media integration
 - [ ] Multi-language support
 - [ ] Advanced inventory management
-- [ ] Subscription-based products
+- [ ] Subscription-based products#   D r e s s E C o m m e r c e  
+ 
